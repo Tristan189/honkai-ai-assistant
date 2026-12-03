@@ -142,12 +142,33 @@
 5. **可测试性**：把 Prompt 拼接和兜底判断抽成纯函数，用 pytest 在不调用真实模型的情况下覆盖核心逻辑。
 6. **安全意识**：API Key 和 GitHub Token 放在 `.env`，通过 `.gitignore` 排除，避免凭证入库。
 
-## 8. Git 仓库与提交规范
+## 8. 工程与版本控制规范
 
-- **主仓库**：https://github.com/Tristan189/honkai-ai-assistant
-- **主分支**：`main`
-- **origin**：指向上述仓库，`main` 跟踪 `origin/main`
-- **pushurl**：使用 `https://github.com:443/...` 直连，绕过全局 Git 镜像地址重写
-- **提交范围**：代码、文档、测试脚本、知识库统一放在该仓库
-- **排除文件**：`.env`、`.venv/`、`__pycache__/`、`feedback_log.csv` 不提交
-- **默认流程**：完成任务后直接 `commit` 并 `push` 到 `origin/main`，不再询问推送目标
+### 8.1 代码统一性
+
+本项目（包含所有核心代码、测试脚本、开发日志、CSV 知识库等）统一托管在单一主仓库：
+
+- 仓库：`Tristan189/honkai-ai-assistant`
+- 地址：https://github.com/Tristan189/honkai-ai-assistant
+- 不在仓库外单独存放项目附属文件
+
+### 8.2 分支管理
+
+- 主分支：`main`
+- 本地 `main` 跟踪 `origin/main`
+- 所有提交默认进入 `main`，保持单一主干
+- `origin` 已绑定上述仓库；push 使用 `https://github.com:443/...` 直连，绕过全局 Git 镜像地址重写
+
+### 8.3 AI 协作规范
+
+- 后续所有通过 AI 生成的新文件或修改，默认直接 `commit` 并 `push` 到该已有仓库；
+- 不再新建仓库，也不把文件单独存放到其他目录；
+- 默认流程：修改代码 → 涉及核心逻辑先跑 `pytest` → 在 `DEV_LOG.md` 顶部追加当天日志 → `commit` → `push` 到 `origin/main`；
+- 不再询问“推送到哪里”。
+
+### 8.4 安全规范
+
+- 严禁将 `.env` 等包含敏感密钥的文件推送到公共仓库；
+- `.env`、`.venv/`、`__pycache__/`、`feedback_log.csv` 已加入 `.gitignore`；
+- 仓库只保留代码、文档、测试、CSV 知识库等可公开内容；
+- 推送凭证不写入 remote URL，运行时从 `.env` 读取并通过临时 askpass 使用。
