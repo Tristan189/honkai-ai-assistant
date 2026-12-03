@@ -14,6 +14,25 @@
 
 ---
 
+## 2026-12-03｜Git 仓库绑定与自动推送规范
+
+- **修改模块**：Git remote 配置、`DEV_LOG.md`、`ARCHITECTURE.md`。
+- **业务痛点**：
+  - 本地目录一开始不是 Git 仓库，提交和推送目标不明确；
+  - 全局 Git 配置把 GitHub 地址重写到了 `ghfast.top` 镜像，推送路径不稳定；
+  - 每次完成任务都要询问“推送到哪里”，影响连续开发效率。
+- **技术实现方案**：
+  - 将 `origin` 固定为 `https://github.com/Tristan189/honkai-ai-assistant.git`；
+  - 本地 `main` 跟踪 `origin/main`；
+  - 单独设置 `remote.origin.pushurl` 为 `https://github.com:443/...`，绕过全局 `insteadOf` 对 push 地址的重写；
+  - 后续所有代码、文档、测试文件默认直接 commit 并 push 到该仓库，不再询问推送目标。
+- **遇到的坑及解决方式**：
+  - 全局 `url.https://ghfast.top/https://github.com/.insteadOf` 同时影响 fetch 和 push，导致 `git remote -v` 显示镜像地址；
+  - 使用带 `:443` 端口的直连 pushurl 可以绕过前缀匹配；
+  - 推送凭证不写入 remote URL，每次从 `.env` 读取 Token 并通过临时 askpass 使用，避免令牌出现在命令或仓库配置中。
+
+---
+
 ## 2026-12-03｜工程化规范与自动化测试
 
 - **修改模块**：

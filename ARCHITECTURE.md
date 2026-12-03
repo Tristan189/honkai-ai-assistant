@@ -141,3 +141,13 @@
 4. **Streamlit 状态管理**：用 `session_state` 管理多轮历史和待处理问题，统一快捷按钮与手动输入。
 5. **可测试性**：把 Prompt 拼接和兜底判断抽成纯函数，用 pytest 在不调用真实模型的情况下覆盖核心逻辑。
 6. **安全意识**：API Key 和 GitHub Token 放在 `.env`，通过 `.gitignore` 排除，避免凭证入库。
+
+## 8. Git 仓库与提交规范
+
+- **主仓库**：https://github.com/Tristan189/honkai-ai-assistant
+- **主分支**：`main`
+- **origin**：指向上述仓库，`main` 跟踪 `origin/main`
+- **pushurl**：使用 `https://github.com:443/...` 直连，绕过全局 Git 镜像地址重写
+- **提交范围**：代码、文档、测试脚本、知识库统一放在该仓库
+- **排除文件**：`.env`、`.venv/`、`__pycache__/`、`feedback_log.csv` 不提交
+- **默认流程**：完成任务后直接 `commit` 并 `push` 到 `origin/main`，不再询问推送目标
