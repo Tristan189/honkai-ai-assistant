@@ -140,6 +140,23 @@ def build_system_prompt(knowledge: str) -> str:
 【知识库结束】"""
 
 
+def build_chat_messages(knowledge_text: str, history: list[dict]) -> list[dict]:
+    """
+    组装真正发给大模型的消息列表：
+    - 第一条是包含知识库的 System Prompt；
+    - 后面是历史消息，只保留 role/content，去掉 id、sources 等前端字段。
+
+    单独抽成纯函数，便于 pytest 验证“用户问题 + 知识库内容”是否都被正确放入。
+    """
+    return [
+        {"role": "system", "content": build_system_prompt(knowledge_text)},
+        *[
+            {"role": item["role"], "content": item["content"]}
+            for item in history
+        ],
+    ]
+
+
 # ---------------------------------------------------------------------------
 # 4. 创建智谱 GLM 客户端
 # ---------------------------------------------------------------------------
@@ -270,6 +287,14 @@ def render_feedback(message: dict) -> None:
         st.rerun()
 
 
+def is_knowledge_miss(answer: str) -> bool:
+    """
+    判断模型回答是否触发了“知识库未命中”的兜底文案。
+    抽成纯函数后，pytest 不需要调用真实大模型就能验证转人工逻辑。
+    """
+    return NOT_FOUND_MARKER in answer
+
+
 def render_answer_extras(message: dict, show_sources: bool) -> None:
     """
     统一渲染 AI 回答下方的业务组件：
@@ -277,7 +302,7 @@ def render_answer_extras(message: dict, show_sources: bool) -> None:
     2. 开启开关 -> 知识来源折叠面板；
     3. 正常回答 -> 点赞/点踩反馈。
     """
-    if NOT_FOUND_MARKER in message["content"]:
+    if is_knowledge_miss(message["content"]):
         render_handoff(message.get("question", ""))
 
     if show_sources and message.get("sources"):
@@ -322,22 +347,13 @@ def handle_user_question(
             try:
                 client = get_client(API_KEY, BASE_URL)
 
-                # 只把 role/content 传给模型，去掉 id、sources 等前端字段
-                api_history = [
-                    {"role": item["role"], "content": item["content"]}
-                    for item in st.session_state.messages
-                ]
-
+                # 统一由纯函数组装 System Prompt + 历史消息
                 response = client.chat.completions.create(
                     model=MODEL_NAME,
-                    # System Prompt + 全部历史消息 = 具备上下文的多轮对话
-                    messages=[
-                        {
-                            "role": "system",
-                            "content": build_system_prompt(knowledge_text),
-                        },
-                        *api_history,
-                    ],
+                    messages=build_chat_messages(
+                        knowledge_text,
+                        st.session_state.messages,
+                    ),
                     temperature=0.1,  # 客服场景大幅降低随机性，避免模型发散或自行补充知识
                 )
                 answer = (
