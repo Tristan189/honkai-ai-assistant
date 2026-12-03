@@ -27,4 +27,1267 @@ Visit the official redemption website at
 https://hsr.hoyoverse.com/gift
 .
 Log in to your account.
-Enter the code to redeem.",https://support.hoyoverse.com/hc/en-us/articles/50913708258713-How-to-redeem-a-code,2025/11/20
+Enter the code to redeem.",https://support.hoyoverse.com/hc/en-us/articles/50913708258713-How-to-redeem-a-code,2025-11-20
+2,跃迁与保底,玩法规则,为什么没抽到想要的角色？我的账号是不是被动手脚了？,Why didn't I get the character I wanted from the warp? Is my account bugged?,"跃迁获得的角色严格依照角色卡池公示的**概率与规则**产出。
+
+- 详细规则与概率请查看跃迁界面的「查看详情」页；
+- **所有账号的概率完全一致**，官方无法、也不会对任何账号的概率进行干预或修改。","Characters obtained from the Warp System are based on the rates and probabilities listed on the Character Banner.
+For detailed information on rules and rates, please refer to the
+View Details
+tab on the Warp banner.
+Important: The rates are equal for all accounts. We cannot influence or change the rates for any game account.",https://support.hoyoverse.com/hc/en-us/articles/50913709602713-Why-didn-t-I-get-the-character-I-wanted-from-the-warp-Is-my-account-bugged,2026-06-07
+3,跃迁与保底,玩法规则,光锥活动跃迁的保底怎么算？垫抽能继承吗？,"How does the guarantee system work for the Light Cone Event Warp, and does my pity carry over?","光锥活动跃迁的保底规则：
+
+| 规则 | 说明 |
+| --- | --- |
+| 硬保底 | **80 抽**内必出 5 星光锥；抽到任意 5 星光锥后计数重置 |
+| 限定概率 | 每次 5 星有 **75%** 为当期**限定**光锥 |
+| 大保底 | 若抽到的 5 星不是限定，则下一次 5 星**必定**为限定 |
+| 垫抽继承 | 已累计的抽数**继承**到后续所有光锥活动跃迁 |
+
+**重要：** 光锥活动跃迁、角色活动跃迁、角色联动跃迁、光锥联动跃迁、始发跃迁这五类卡池的保底计数**各自独立计算，互不影响**。","The guarantee system for Light Cone Event Warps follows these rules:
+You are guaranteed to receive a 5-star Light Cone within 80 Warps. This count resets after you obtain any 5-star Light Cone.
+Each 5-star Light Cone you receive has a 75% chance of being the featured one.
+If you receive a 5-star Light Cone that is not the featured one, your next 5-star is guaranteed to be the featured one.
+Your accumulated Warp count carries over to all subsequent Light Cone Event Warps.
+The guarantee counts for Light Cone Event Warps, Character Event Warps, Character Collaboration Warps, Light Cone Collaboration Warps, and Departure Warps are calculated independently and do not affect each other.",https://support.hoyoverse.com/hc/en-us/articles/50913708153625-How-does-the-guarantee-system-work-for-the-Light-Cone-Event-Warp-and-does-my-pity-carry-over,2025-11-20
+4,奖励领取与找回,玩法规则,每日奖励忘记领了，能补发吗？,How can I get my daily rewards reissued if I forgot to claim them?,"每日重置后，未领取的每日奖励**无法补发、无法找回**。
+
+请在每日重置前领取，避免损失。","Unclaimed daily rewards cannot be reissued or recovered after the daily reset.
+Please claim your rewards before the daily reset to avoid losing them.",https://support.hoyoverse.com/hc/en-us/articles/50913707917209-How-can-I-get-my-daily-rewards-reissued-if-I-forgot-to-claim-them,2025-11-20
+5,奖励领取与找回,玩法规则,周本重置后，模拟宇宙/差分宇宙没领的奖励还能补吗？,Why can't I retrieve my unclaimed weekly rewards from the Simulated or Divergent Universe after the weekly reset?,"**情况一：重置前没领**
+
+模拟宇宙与差分宇宙的周常奖励，若未在每周重置前领取，将**永久失效**。受系统限制，无法找回或补发。请及时领取积分与奖励。
+
+**情况二：领了但没到账**
+
+若确认已领取却未出现在账号中，可能是显示或连接问题，请尝试：
+
+1. 重启游戏；
+2. 在登录界面使用**文件校验工具**修复游戏文件；
+3. 确认网络连接稳定；
+4. PC/移动端可在 手机菜单 → 问题反馈 → 账号记录 中核对**货币记录**。","Situation 1: You did not claim your rewards before the weekly reset.
+Weekly rewards from the Simulated Universe or Divergent Universe are permanently lost if not claimed before the weekly reset. Due to system limitations, these rewards cannot be recovered or reissued. Please claim your points and rewards promptly to avoid this issue in the future.
+Situation 2: You claimed your rewards, but they are missing.
+If you claimed your rewards but they did not appear in your account, it may be a display or connection issue. Please try the following steps:
+Restart the game.
+From the login screen, use the
+file verification tool
+to repair game files.
+Ensure you are on a stable network connection.
+Check your Currency Record on PC/Mobile via the Smartphone menu > Bug Report > Account History.",https://support.hoyoverse.com/hc/en-us/articles/50913742922009-Why-can-t-I-retrieve-my-unclaimed-weekly-rewards-from-the-Simulated-or-Divergent-Universe-after-the-weekly-reset,2025-11-20
+6,奖励领取与找回,玩法规则,「位面分裂」活动消失了，双倍奖励也没了？,Why did the Planar Fissure event disappear and stop giving double rewards?,"活动从旅情见闻（Travel Log）中消失，有两种**设计内**的原因：
+
+| 原因 | 说明 |
+| --- | --- |
+| 奖励次数用尽 | 特殊奖励活动有奖励上限，达到上限后不再提供双倍 |
+| 活动周期结束 | 到期后活动会从界面移除 |
+
+可在旅情见闻的「活动说明」中查看具体时长与剩余奖励次数。
+
+**核对奖励记录：** 菜单 → 问题反馈 → 自助服务 → 账号记录 → 遗器记录（4 星及以上）。","The Planar Fissure event may disappear from your
+Travel Log
+for two intended reasons:
+1.
+Reward Limit Reached:
+Special reward events have a maximum number of bonus claims. The event will stop giving double rewards once you reach this limit.
+2.
+Event Period Ended:
+The event is removed from the interface once its scheduled duration is over.
+You can view the specific duration and remaining reward attempts for an event in the
+Event Notes
+via the
+Travel Log
+.
+To review your reward history for confirmation: Navigate to
+Menu
+>
+Bug Report
+>
+Self-Service >
+Select
+Account History > Relic History (4-star or above).",https://support.hoyoverse.com/hc/en-us/articles/50913754876697-Why-did-the-Planar-Fissure-event-disappear-and-stop-giving-double-rewards,2025-11-20
+7,奖励领取与找回,玩法规则,忘却之庭重置后，没领的奖励能找回吗？,How can I recover my unclaimed Forgotten Hall rewards after the reset?,"受系统限制，忘却之庭的未领取奖励在**重置后无法找回**。
+
+请在奖励过期前及时领取，避免损失。",Unclaimed rewards from the Forgotten Hall cannot be recovered after the reset due to system limitations. Please claim your rewards before they expire to avoid any losses.,https://support.hoyoverse.com/hc/en-us/articles/50913753781273-How-can-I-recover-my-unclaimed-Forgotten-Hall-rewards-after-the-reset,2025-11-20
+8,奖励领取与找回,玩法规则,奖励没收到怎么办？,What should I do if I am missing rewards in Honkai: Star Rail?,"**排查步骤：**
+
+1. 检查游戏内邮箱是否有新消息或礼包附件；
+2. 确认相关活动或任务目标**已全部完成**并已领取奖励；
+3. 重启游戏，刷新账号状态与邮箱；
+4. PC/移动端可在 手机菜单 → 问题反馈 → 账号记录 中核对货币记录。
+
+**联系客服前请准备：**
+
+- 游戏 UID 与所在服务器区域；
+- 缺失奖励的详细说明，以及对应的活动/任务；
+- 相关截图（活动完成情况、游戏内邮箱、报错信息等）。
+
+**提交方式：** 进入游戏 → 手机菜单 → **问题反馈** → 自助服务下的「问题提交」，填写详细描述并附截图或视频。","Troubleshooting Steps
+Check your in-game mailbox for new messages or gift attachments.
+Verify that you have fully completed the relevant event or mission objectives and claimed the rewards.
+Restart Honkai: Star Rail to refresh your account status and mailbox.
+Check your Currency Record on PC/Mobile via the
+Smartphone menu
+>
+Bug Report
+>
+Account History
+.
+Information to Provide
+Before contacting us, please gather the following information:
+Your Honkai: Star Rail UID and server region.
+A detailed description of the missing reward and the associated event/quest.
+Relevant screenshots (e.g., event completion, in-game mailbox, error messages).
+Contact Us
+If the issue persists, please contact us with the information you gathered.
+Launch Honkai: Star Rail and tap the
+Bug Report
+in the
+Smartphone menu
+.
+Select
+Issue Submission
+under Self-Service.
+Fill out the issue description with detailed information and attach any supporting screenshots or videos.
+Submit your ticket. Our support team will review it and provide an update as soon as possible.",https://support.hoyoverse.com/hc/en-us/articles/49686177273113-What-should-I-do-if-I-am-missing-rewards-in-Honkai-Star-Rail,2025-11-20
+9,帕姆与日常,玩法规则,帕姆的任务是怎么刷新的？,How do Pom-Pom's missions refresh?,"帕姆的任务**不按固定的每日节奏**刷新，而是采用**概率机制**，且可刷新的任务总量有限。
+
+- 如果一段时间没接到任务，可以多去星穹列车上找帕姆，提高刷出任务的概率；
+- 若已完成当前全部可用任务，需等待任务随时间补充后才会出现新的。","Pom-Pom's missions do not refresh on a fixed daily schedule. Instead, they operate on a probability-based system with a limited stock of available missions.
+If you have not received a mission in a while, try visiting Pom-Pom on the Astral Express more frequently to increase your chances of getting one.
+If you have completed all available missions, please wait for the missions to replenish over time before new ones appear.",https://support.hoyoverse.com/hc/en-us/articles/52306209648153-How-do-Pom-Pom-s-missions-refresh,2025-11-20
+10,帕姆与日常,玩法规则,为什么我的帕姆任务刷新时间和别人不同？,Why is the refresh time for my Pom-Pom's tasks different?,"帕姆的任务存在**刷新上限**，可用任务数量会随你的活跃情况变化：
+
+- **访问不频繁时**：一次性可接到的任务可能更多；
+- **任务已全部完成时**：需等待新任务释出。","Pom-Pom's missions have a refresh limit. The number of available missions may vary based on your activity.
+Situation 1: Infrequent Visits
+Visiting Pom-Pom less frequently may result in more missions being available at once.
+Situation 2: All Missions Completed
+If you have finished all available missions, please wait for new tasks to be released.",https://support.hoyoverse.com/hc/en-us/articles/50913722373657-Why-is-the-refresh-time-for-my-Pom-Pom-s-tasks-different,2025-11-20
+11,帕姆与日常,玩法规则,为什么无法与帕姆交互领取开拓等级奖励？,Why can't I interact with Pom-Pom to claim my Trailblaze Level rewards?,"先检查任务日志中是否有**占用帕姆或星穹列车**的任务。
+
+部分任务进行期间会占住帕姆或列车场景，必须先完成这些任务，帕姆才会出现。
+
+- 如果尚未完成 **Home Decor（家居装饰）** 任务，请先完成它，再去找帕姆；
+- 若以上都确认无误仍无法交互，请附问题视频联系客服。","Trailblazers may check to see if their quest logs have any current quests that is currently occupying Pom-Pom or on the Astral Express.
+Sometimes there will be quests which will be occupying Pom-Pom or the Astral Express; and those quests will be required to be completed first before Pom-Pom will appear.
+If the Trailblazer has yet to complete the quest: Home Decor, they are advised to complete the relevant quest first before attempting to find Pom-Pom again.
+If after the above measures Pom-Pom is still not available, please kindly contact Customer Service with a video of the issue.",https://support.hoyoverse.com/hc/en-us/articles/52306209443481-Why-can-t-I-interact-with-Pom-Pom-to-claim-my-Trailblaze-Level-rewards,2025-11-20
+12,剧情与任务推进,玩法规则,如何跳过对话？,How do I skip dialogues in the game?,"剧情对话会按内容切分成若干段落。跳过时会展示该段落中登场的主要角色与关键事件摘要。
+
+**适用范围：** 开拓任务、开拓续闻、同行任务、冒险任务中的对话。
+
+**不适用：** 过场动画与探索玩法中的内容。
+
+**操作：** 点击右上角的图标即可使用跳过功能。","Story conversations will be broken into segments based on content. When skipping, you'll see a summary of the major characters and key events that appeared in the skipped segment. The Dialogue Skip feature will apply to dialogues in Trailblaze Mission, Trailblaze Continuance, Companion Mission, and Adventure Mission. It does not apply to cutscenes or exploration gameplay.
+You may use the Dialogue Skip function by clicking the icon on the top right.",https://support.hoyoverse.com/hc/en-us/articles/50913753810329-How-do-I-skip-dialogues-in-the-game,2025-11-20
+13,奖励领取与找回,玩法规则,为什么没拿到成就奖励？,Why didn't I receive my Achievement Reward?,"战斗中的提示只表示你**在该场战斗**中满足了某个成就的条件。要让成就正式登记到账号，必须达成成就本身的判定标准。
+
+满足条件却未收到奖励时，请核对：
+
+1. 解锁成就所用的**方法是否正确**；
+2. 所有前置条件与判定条件是否**全部达成**。
+
+更详细的攻略建议到星铁社区与其他开拓者交流，或参考社区攻略。","The in-battle notification indicates you have met an achievement's conditions for that specific fight. To officially register the achievement to your account, you must meet the criteria of the achievement.
+If you have not received your reward after meeting an achievement's conditions, please check the following:
+Ensure the method you used to unlock the achievement was correct.
+Confirm that all prerequisites and conditions have been met.
+For more detailed strategies, we recommend discussing with other Trailblazers or consulting guides in the Honkai: Star Rail community.",https://support.hoyoverse.com/hc/en-us/articles/50913753787545-Why-didn-t-I-receive-my-Achievement-Reward,2025-11-20
+14,剧情与任务推进,玩法规则,使用剧情跳过会影响成就获取吗？,Will using the story skip function affect my ability to get achievements?,"**不会。** 使用剧情跳过功能不影响任何成就的获取。
+
+如果你确信某成就的条件已完成却仍未获得，可联系客服进一步核实。","Using the story skip feature does not impact achievement acquisition.
+If you believe that you have an achievement that you have completed the conditions for, and not yet obtained it, you may contact customer service for further assistance.",https://support.hoyoverse.com/hc/en-us/articles/50913709295513-Will-using-the-story-skip-function-affect-my-ability-to-get-achievements,2025-11-20
+15,养成与材料,玩法规则,自定义合成需要多少自塑尘脂？,How many Self-Modeling Resin are required for Customized Synthesis?,"所需数量取决于你要指定多少条属性：
+
+| 指定内容 | 所需自塑尘脂 |
+| --- | --- |
+| 1 条主属性 + 1 条副属性 | 2 个 |
+| 1 条主属性 + 2 条副属性 | 5 个 |","The number of resins required depends on how many stats you wish to specify:
+To specify 1 Main Stat and 1 Subsidiary Stat, you will need 2 Self-Modeling Resin.
+To specify 1 Main Stat and 2 Subsidiary Stats, you will need 5 Self-Modeling Resin.",https://support.hoyoverse.com/hc/en-us/articles/50913753850905-How-many-Self-Modeling-Resin-are-required-for-Customized-Synthesis,2025-11-20
+16,养成与材料,玩法规则,为什么养成指引里的材料数量不对？,Why does the cultivation guidance show an incorrect quantity of materials?,"这通常是**筛选开关**导致的。
+
+若要查看所需材料总量，请取消勾选「**仅计算推荐升级的行迹**」选项。","This discrepancy may occur if a specific filter is enabled. To view the total required materials, please uncheck the
+Only calculate Traces that are recommended to level up
+option.",https://support.hoyoverse.com/hc/en-us/articles/52306165153049-Why-does-the-cultivation-guidance-show-an-incorrect-quantity-of-materials,2025-11-20
+17,养成与材料,玩法规则,刚获得的遗器不见了？,Why are my recently obtained Relics missing?,"如果找不到刚获得的遗器，它很可能已被用于**强化**。4 星及以上遗器的消耗记录可以查询：
+
+1. 点击屏幕左上角的**手机图标**；
+2. 进入 **问题反馈 → 账号记录 → 遗器记录**。
+
+**额外的补救渠道：** 若 5 星遗器是在最近 **7 天**内误分解的，可查看 问题反馈 → **遗器找回**。
+
+> 注意：已被用作强化材料的遗器**不在**找回范围内。","If you cannot find a recently acquired Relic, it may have been used for enhancement. You can check the consumption records for 4-star and above Relics.
+Tap the
+phone icon
+in the top-left corner of the screen.
+Navigate to
+Bug Report >
+Account History >
+Relic History
+.
+You may also check Bug Report > Relic Salvage Retrieval as well, if your 5 Star Relic was mistakenly dismantled within the past 7 days.
+*Please note that relics used for enhancement, will not be eligible for Salvage Retrieval.",https://support.hoyoverse.com/hc/en-us/articles/50913727504537-Why-are-my-recently-obtained-Relics-missing,2025-11-20
+18,养成与材料,玩法规则,「灵魂之泪」和「梦之泪」有什么区别？,Difference Between Tears of Souls and Tears of Dreams,"两者都是用于**替代缺失养成材料**的道具，资源不足时游戏会自动提示使用。
+
+| 道具 | 外观 | 替代对象 |
+| --- | --- | --- |
+| 灵魂之泪**（Tears of Souls） | 深紫色 | 敌人掉落的材料不足时使用 |
+| 梦之泪**（Tears of Dreams） | 浅蓝色 | 从萼片（Calyx）获取的行迹材料不足时使用 |
+
+替代比例随被替代材料的稀有度而不同。
+
+> ⚠️ **两者不可互换。** 灵魂之泪只对应敌人掉落，梦之泪只对应萼片或合成材料。","Tears of Souls and Tears of Dreams are two distinct items used to substitute for missing upgrade materials. The game will automatically prompt you to use them when you are short on resources.
+Tears of Souls (Dark Purple):
+A substitute for materials dropped by enemies when they are insufficient.
+Tears of Dreams (Light Blue):
+A substitute for Path Materials obtained from Calyx when they are insufficient.
+The substitution ratio for these items varies depending on the rarity of the material being replaced.
+Important: These two items are not interchangeable. Tears of Souls are exclusively for enemy drops, while Tears of Dreams are for Calyx or synthesized materials.",https://support.hoyoverse.com/hc/en-us/articles/50913754898457-Difference-Between-Tears-of-Souls-and-Tears-of-Dreams,2025-11-20
+19,大世界与角色,玩法规则,星穹列车留声机选的音乐为什么总是被重置？,Why does my selected music on the Astral Express phonograph keep resetting?,"列车上的背景音乐是**动态**的，会随任务进度或角色互动而变化，从而覆盖你的选择。
+
+**排查步骤：**
+
+1. 选择唱片后，务必按下 **Set Coach Music（设定车厢音乐）** 按钮确认；
+2. **停止追踪**当前任务——部分任务会覆盖环境音乐；
+3. 在登录界面使用「校验文件完整性」，检查文件是否损坏；
+4. 清除游戏缓存；
+5. 关闭不必要的后台程序；
+6. 重启设备后重新启动游戏；
+7. 确认杀毒软件未拦截游戏，必要时加入白名单；
+8. 通过游戏内手机菜单退出，等待约 **10 分钟**后重新登录。","The background music on the Astral Express is dynamic. It can change based on your mission progress or character interactions, which may override your selection.
+Troubleshooting Steps
+After selecting a disc, press the
+Set Coach Music
+button to confirm.
+Stop tracking your current mission, as some quests can override the ambient music.
+On the login screen, use the
+verify file integrity
+option to check for corrupted game files.
+Clear the game's cache.
+Close any unnecessary background applications.
+Restart your device and then relaunch the game.
+Check that your antivirus software is not blocking the game and add it to the allowlist if necessary.
+Exit the game via the in-game
+Phone Menu
+, wait for about 10 minutes, and then log back in.",https://support.hoyoverse.com/hc/en-us/articles/50913754986649-Why-does-my-selected-music-on-the-Astral-Express-phonograph-keep-resetting,2025-11-20
+20,玩法解锁,玩法规则,如何解锁「凝滞虚影」？,How do I unlock Stagnant Shadow?,"需先完成开拓任务**「均衡的试炼·其二」**。
+
+该任务的前置条件：
+
+1. 开拓等级达到 **30**；
+2. 完成开拓任务**「归途」**；
+3. 完成开拓任务**「均衡的试炼·其一」**。
+
+完成任务后该玩法**永久解锁**。这一任务属于强制前置——即便你以为自己此前已经能进入，也必须完成它。","To access Stagnant Shadow challenges, you must first complete the Trailblaze Mission
+Trial of the Equilibrium: Part Two
+.
+Please make sure that you meet the following prerequisites for the quest:
+Reach Trailblaze Level 30.
+Completed the Trailblaze Mission
+The Return
+.
+Completed the Trailblaze Mission
+Trial of Equilibrium: Part One
+.
+Upon completion of the mission, the feature will be permanently unlocked. This mission is a mandatory prerequisite, even if you believe you had access previously.",https://support.hoyoverse.com/hc/en-us/articles/50913737829657-How-do-I-unlock-Stagnant-Shadow,2025-11-20
+21,玩法解锁,玩法规则,「大敌名录」的档案条目怎么获得？,How do I get the List of Archenemies archive entries?,"1. 前往**神策府**，找到 NPC **Qingzu**；
+2. 与她附近各个角落的**书架**交互。
+
+> **重要：** 可能需要**多次**交互。持续操作，直到出现「条目已加入档案」的提示为止。
+
+若按上述步骤仍缺条目，请联系客服协助。","Go to the
+Seat of Divine Foresight
+and speak with the NPC
+Qingzu
+.
+Interact with the bookshelves located near her in each corner.
+Important: You may need to interact with the bookshelves multiple times. Continue until a notification confirms the entries have been added to your Archive.
+Contact Us
+If the entries are still missing after following these steps, please contact Customer Service for further assistance.",https://support.hoyoverse.com/hc/en-us/articles/50913727448601-How-do-I-get-the-List-of-Archenemies-archive-entries,2025-11-20
+22,大世界与角色,玩法规则,角色卡住或掉出地图怎么办？,What should I do if my character is stuck or falls through the map?,"**排查步骤：**
+
+1. 传送到其他位置；
+2. 重启设备与游戏客户端；
+3. 登出后重新登录；
+4. 校验游戏文件完整性。
+
+> 若仍无改善，请附问题录像联系客服。","If your character is stuck or has fallen through the game map, please try the following Troubleshooting Steps:
+Teleport to a different location.
+Restart your device and the game client.
+Log out of the game and then log back in.
+Verify the integrity of your game files.
+If the issue persists, please contact Customer Support with a video recording of the problem for further assistance.",https://support.hoyoverse.com/hc/en-us/articles/50913726666905-What-should-I-do-if-my-character-is-stuck-or-falls-through-the-map,2025-11-20
+23,玩法解锁,玩法规则,为什么模拟宇宙开局没有祝福/奇物？,Why don't I receive Blessings or Curios at the start of a Simulated Universe run?,"要在开局获得初始货币、奇物或祝福，你必须在上一次模拟宇宙中**至少通关一个区域**，才有机会在开局选择祝福。
+
+详细机制见游戏内教程：**教程 → 模拟宇宙 → 开拓的祝福**。","To receive starting currency, curio or a blessing, you must clear at least one domain in your previous Simulated Universe run in order to have the chance to select a Blessing. For more details, please see the in-game tutorial:
+Tutorials
+>
+Simulated Universe
+>
+Blessings of Trailblaze
+.",https://support.hoyoverse.com/hc/en-us/articles/50913742142745-Why-don-t-I-receive-Blessings-or-Curios-at-the-start-of-a-Simulated-Universe-run,2025-11-20
+24,活动与社区,技术故障,网页活动投稿区找不到我的作品？,Why can't I find my submission in the event's voting section?,"如果找不到自己已提交的参赛作品，请按以下方式排查：
+
+- 用**提交表单时填写的创作者名称原文**进行搜索（注意完全一致）。
+
+仍未找到时，请联系客服并提供：
+
+| 项目 | 说明 |
+| --- | --- |
+| 语言 | 投稿所用语言 |
+| 创作者名称 | 与提交时一致 |
+| 作品 ID | 如有 |
+| 作品原始链接 | — |
+| 截图或录屏 | 相关凭证 |
+| 玩家信息 | UID 与服务器 |
+| 活动链接 | — |","If you are unable to find your submission for the relevant web event that you have submitted an entry for, please follow the steps below.
+Troubleshooting Steps
+Please search for your work using the exact creator's name you entered on the submission form.
+Contact Us
+If you still cannot locate your submission, please contact Customer Support with the following information for assistance:
+Language
+Creator's Name
+Work ID (if available)
+Original Link to the Work
+Relevant screenshots or screen recordings
+Your Player Information (UID and Server)
+Event Link",https://support.hoyoverse.com/hc/en-us/articles/52306209870361-Why-can-t-I-find-my-submission-in-the-event-s-voting-section,2025-11-20
+25,活动与社区,技术故障,收不到 Twitch Drop 掉宝奖励,Unable to Receive Twitch Drop Rewards,"Twitch 掉宝奖励**有时效限制**，活动结束后无法补领。
+
+**排查步骤：**
+
+1. 回到活动页面，点击「绑定并激活 Twitch Drops」或「关注该 Twitch 频道」按钮，确保 HoYoverse 账号与 Twitch 账号**已正确绑定**；
+2. 检查游戏内邮箱。在 Twitch 领取后，奖励到账最多需要 **24 小时**。
+
+> 超过 24 小时仍未收到，请联系客服并提供两张截图：显示你进度的活动页面、Twitch 账号「设置 → 连接 → 其他连接」页面。","Troubleshooting Steps
+Twitch Drop rewards are time-limited and cannot be claimed after an event has ended.
+Go to the event website and click the
+Link and activate Twitch Drops
+or
+Follow this Twitch Channel
+button to ensure your HoYoverse and Twitch accounts are correctly linked.
+Check your in-game mail for the rewards. Please allow up to 24 hours for delivery after claiming them on Twitch.
+Contact Us
+If the issue persists after 24 hours, please contact Customer Support with the following screenshots:
+The event page showing your progress.
+A screenshot of your Twitch account under
+Settings > Connections > Other Connections
+.",https://support.hoyoverse.com/hc/en-us/articles/52306169328921-Unable-to-Receive-Twitch-Drop-Rewards,2026-05-16
+26,启动器与安装,技术故障,下载或安装出问题怎么办？,What should I do if I have download or installation issues?,"**情况一：下载卡在 100%**
+
+进度到 100% 后，启动器正在**校验游戏资源完整性**，请耐心等待完成。若长时间无响应，请联系客服。
+
+**情况二：下载慢或报错（如 600x）**
+
+- 切换网络后重新开始下载；
+- 若装在机械硬盘（HDD）上，建议改装到**固态硬盘（SSD）**以获得更好表现。
+
+**情况三：提示「Timeout, resource download failed, please try again」**
+
+这是**网络不稳定**导致的。尝试切换连接方式，例如 Wi-Fi 与移动数据互换。","Situation 1: The download status is stuck at 100%.
+When a download reaches 100%, the launcher verifies the integrity of game resources. Please wait for this process to finish.
+If it remains stuck for an extended time, please contact Customer Support.
+Situation 2: The download speed is slow or fails with an error (e.g., 600x).
+Switch to a different network and restart the download.
+If you use a mechanical hard drive (HDD), consider installing the game on a solid-state drive (SSD) for better performance.
+Situation 3: A ""Timeout, resource download failed, please try again"" error appears.
+This error indicates an unstable network. Please try switching your connection, for example, from Wi-Fi to mobile data or vice versa.",https://support.hoyoverse.com/hc/en-us/articles/52362159602073-What-should-I-do-if-I-have-download-or-installation-issues,2026-10-29
+27,启动器与安装,技术故障,HoYoPlay 启动器出问题怎么办？,What should I do if I encounter issues with the HoYoPlay launcher?,"按你的具体现象对照处理：
+
+**① 游戏无法启动**（用 HoYoPlay 或桌面快捷方式都打不开）
+
+1. 在 Windows 搜索栏搜索并打开「区域设置」；
+2. 选择「其他日期、时间和区域设置」；
+3. 在「区域」下点击「更改日期、时间或数字格式」；
+4. 切到「管理」选项卡，点击「更改系统区域设置」；
+5. 勾选「**Beta: 使用 Unicode UTF-8 提供全球语言支持**」；
+6. 确定后**重启电脑**生效。
+
+**② 启动器卡顿或无响应**
+
+- 检查磁盘剩余空间是否充足；
+- 关闭不必要的后台程序与进程。
+
+**③ 提示「磁盘空间不足」，可用空间显示 -0.00 KB**
+
+使用官方修复工具：下载 https://hoyo.link/fE2lFBAL ，按安装包内 .txt 文件的说明操作。
+
+**④ 打开启动器时报「Application error」**
+
+多为**显卡驱动过旧**，更新到最新版本即可。","If you are experiencing issues with the HoYoPlay launcher, please find your situation below and follow the corresponding steps.
+The game does not launch
+This can occur if you are unable to launch the game using HoYoPlay or its desktop shortcut.
+In the Windows search bar, search for and open
+Region settings
+.
+Select
+Additional date, time, & regional settings
+.
+Under the
+Region
+section, click
+Change date, time, or number formats
+.
+Navigate to the
+Administrative
+tab and select
+Change system locale
+.
+Check the box for
+Beta: Use Unicode UTF-8 for worldwide language support
+.
+Click
+OK
+and restart your computer to apply the changes.
+The launcher is slow or unresponsive
+Check your device's disk capacity and ensure there is sufficient free space.
+Close any unnecessary background applications or processes.
+The launcher shows an ""Insufficient Disk Space"" error with ""-0.00 KB"" available
+If you see the error message
+""Insufficient disk space. Please clean up the disk or switch to another installation directory""
+, please use our repair tool.
+Download the repair tool here:
+https://hoyo.link/fE2lFBAL
+.
+Follow the instructions in the .txt file included in the installation package to use the tool.
+An ""Application error"" appears when opening the launcher
+This error can occur if your graphics driver is outdated. Please update your computer's graphics driver to the latest version.",https://support.hoyoverse.com/hc/en-us/articles/52362516439577-What-should-I-do-if-I-encounter-issues-with-the-HoYoPlay-launcher,2026-11-04
+28,启动器与安装,技术故障,HoYoPlay 提示「找不到本地游戏」怎么办？,How do I fix the 'Local game not found' error when launching HoYoPlay?,"这是游戏文件未正确关联导致的。
+
+1. 打开 HoYoPlay 启动器；
+2. 点击右上角的**菜单图标（三）**；
+3. 进入「安装位置」，手动选择游戏所在的文件夹；
+4. **注意选对目录层级**：例如完整路径是 `F:\SR\Honkai\Star Rail`，应选择其中的 `Honkai\Star Rail` 文件夹。","If you encounter the “Local game not found” error, please follow these steps to re-associate the game files:
+Open the HoYoPlay Launcher.
+Click the
+menu icon (三)
+in the top-right corner.
+Navigate to
+Installation Location
+and manually select the folder where the game is installed.
+Ensure you select the correct game directory. For example, if the full installation path is F:\SR\Honkai\Star Rail, you should select the Honkai\Star Rail folder.",https://support.hoyoverse.com/hc/en-us/articles/50913727244953-How-do-I-fix-the-Local-game-not-found-error-when-launching-HoYoPlay,2025-11-20
+29,错误码手册,技术故障,星铁常见错误码怎么修？,Resolving Common Honkai: Star Rail Error Codes,"按错误码对照下表处理。
+
+**2002-0-0（解压错误）**
+
+**情况一：Intel 13/14 代 i7/i9 等超频 CPU** —— 需**手动降频**后重试更新。
+
+- **方法 1：BIOS 中关闭超频。** 关闭所有超频设置，包括「Advanced」或「Overclocking」菜单里的「AI」「Auto」等自动超频功能。
+- **方法 2：降低最大倍频。** 通过 BIOS 或 Intel XTU 下调最大倍频：i9-13900K 的 P 核倍频从 55X 降至 53X；i9-14900K 从 60X 降至 54X；同时下调最大睿频，并关闭或降低 Thermal Velocity Boost。
+
+**情况二：其他所有用户** —— 使用修复工具：
+
+1. 下载解压 https://autopatchos.starrails.com/client/client/hoyoplay/StarRail_HoyoPlay_Repair_1.2.5.zip
+2. 运行 `rpg_launcher_res_check.exe` 执行检查；
+3. 检查完成后，回启动器游戏详情页重试更新；
+4. 若更新仍失败，再次运行修复工具后重试；
+5. 仍不行则尝试把游戏装到另一块硬盘。
+
+更新成功后即可删除修复工具。
+
+**其余错误码**
+
+| 错误码 | 含义 | 处理方式 |
+|---|---|---|
+| 2000_0 | 文件校验失败 | PC：登录界面点「更新」校验完整性；无效则换网络；最后可清理注册表 `Computer\HKEY_CURRENT_USER\SOFTWARE\Cognosphere\Honkai: Star Rail`（`Win+R` → `regedit`）删除该文件夹。Android/iOS：点「更新」校验，仍不行则重装 |
+| 4214 | 网络连接异常 | Wi-Fi 用户切换移动数据测试；若仅 Wi-Fi 出错，对路由器做**恢复出厂设置**（注意与重启不同）并更新固件 |
+| (1,107,x) / (1,5,433) | 通用错误 | 重启游戏后重试 |
+| (8002) (1,2,0) (1,4,577) (2,0,1) (2,0,2) (2,0,3) (2,0,4) | 文件损坏 | 完全卸载后重装游戏 |
+| (1,4,2) (1,5,2) (1,1,0) | 驱动文件缺失 | 临时关闭或卸载杀毒软件；用启动器修复功能恢复文件；仍不行则卸载重装 |
+| (1,107,126) | 本地文件缺失 | 用启动器修复功能恢复；或卸载重装 |
+| (1,4,5) | 杀毒软件拦截 | 把安装目录下的 `HoYoKProtect.sys` 与 `StarRail.exe` 加入杀毒白名单；仍不行则临时关闭或卸载杀毒 |
+| (1,107,0) | CPU 兼容性问题 | 多见于 Intel 13/14 代 CPU，进 BIOS 任选其一：关闭 E 核（能效核）、关闭超线程、降低 CPU 频率 |
+| (1,4,1084) | 检测到安全风险 | 游戏无法在安全模式下启动；退出安全模式后重试 |
+| (1,5,8) | 显卡驱动过旧 | 到显卡官网下载并安装最新驱动 |
+| (1,5,1238) / (3,0,0) | 检测到多开 | 不支持同时运行多个实例。用任务管理器结束后台游戏进程，或重启电脑 |
+| (5,85001,3500) | 启动器资源异常 | 关闭启动器后重新打开，重新下载资源 |
+| (5,4,x) | 启动器通用错误 | 关闭启动器重开；无效则重装启动器 |","If you encounter an error code when starting or playing Honkai: Star Rail, please find the corresponding code below for Troubleshooting Steps.
+Error Code 2002-0-0?
+This error may occur for different reasons. Please follow the steps for your specific situation.
+Situation 1: For users with Intel 13th/14th Gen Core i7/i9 or equivalent overclocked CPUs
+Decompression errors on these systems can be resolved by manually underclocking your CPU. After underclocking, retry the update from the launcher’s game details page.
+Method 1: Disable Overclocking in BIOS.
+Disable all overclocking settings, including ""AI"" or ""Auto"" features, which are typically found in the
+Advanced
+or
+Overclocking
+menus.
+Method 2: Reduce Maximum Clock Rate.
+Lower the maximum clock rate via your BIOS settings or Intel XTU. Consider these adjustments:
+For i9-137900K: Reduce the maximum P-core multiplier from 55X to 53X.
+For i9-14900K: Reduce the maximum P-core multiplier from 60X to 54X.
+Lower the maximum turbo boost clock rate.
+Disable or reduce ""Thermal Velocity Boost.""
+For more details, refer to these announcements:
+Unreal:
+https://www.radgametools.com/oodleintel.htm
+Intel:
+https://community.intel.com/t5/Processors/July-2024-Update-on-Instability-Reports-on-Intel-Core-13th-and/m-p/1617113
+Steam:
+https://steamcommunity.com/app/2479810/discussions/0/4355620303682187107/
+Situation 2: For all other users
+Follow these steps to use our repair tool:
+Download and extract the repair tool:
+https://autopatchos.starrails.com/client/client/hoyoplay/StarRail_HoyoPlay_Repair_1.2.5.zip
+Run “rpg_launcher_res_check.exe” to perform the check.
+After the check is complete, retry the update from the launcher’s game details page.
+If the update fails, run the repair tool again before retrying.
+If the problem persists, try downloading the game to a different hard drive.
+The repair tool can be deleted after the update is successful.
+Error Code 2000_0
+For PC:
+Click the
+Update
+button on the login screen to verify file integrity.
+If the issue continues, try switching to a different network.
+As a final step, you can clear the game's Windows Registry entry. To do this, press
+Win + R
+, type
+regedit
+, and navigate to
+Computer\HKEY_CURRENT_USER\SOFTWARE\Cognosphere\Honkai: Star Rail
+to delete the folder.
+For Android/iOS:
+Tap the
+Update
+button on the login screen to verify file integrity.
+If the problem persists, try reinstalling the game.
+Error Code 4214
+This error indicates a network connection issue.
+If you are on Wi-Fi, switch to a mobile data connection to check if the error resolves.
+If the error only occurs on Wi-Fi, perform a factory reset on your router and ensure its firmware is updated. A factory reset is different from a restart; consult your router's manual for instructions.
+Error Codes (1,107,x) or (1,5,433): General Error
+Please restart the game and try again.
+Error Codes (8002), (1,2,0), (1,4,577), (2,0,1), (2,0,2), (2,0,3), or (2,0,4): Corrupted Files
+Your game files may be corrupted. Please uninstall and reinstall the game completely.
+Error Codes (1,4,2), (1,5,2), or (1,1,0): Missing Driver Files
+Antivirus software may be interfering with game files.
+Temporarily disable or uninstall your antivirus software.
+Use the launcher's repair function to restore the missing files.
+If the problem continues, uninstall and reinstall the game.
+Error Code (1,107,126): Missing Local Files
+Use the launcher's repair function to restore missing game files. Alternatively, uninstall and reinstall the game.
+Error Code (1,4,5): Antivirus Interference
+Your antivirus software may be blocking the game. Add
+HoYoKProtect.sys
+and
+StarRail.exe
+, located in the game's installation directory, to your antivirus software's exception list. If the issue persists, try temporarily disabling or uninstalling your antivirus software.
+Error Code (1,107,0): CPU Compatibility Issue
+This error may occur on 13th or 14th Gen Intel CPUs. Try one of the following solutions in your computer's BIOS settings:
+Disable E-cores (Efficient-cores).
+Disable Hyper-Threading.
+Lower the CPU frequency.
+Error Code (1,4,1084): Safe Mode Detected
+The game cannot be launched in Safe Mode. Please exit Safe Mode and restart your computer before running the game.
+Error Code (1,5,8): Insufficient Memory
+Restart your computer to free up memory resources, then launch the game again.
+Error Codes (1,5,1238) or (3,0,0): Multiple Instances Detected
+The game does not support running multiple instances. Close any background game processes using the Task Manager or restart your computer.
+Error Code (5,85001,3500): Sandbox Environment Detected
+The game cannot be run in a sandbox environment. Please launch the game from your main operating system.
+Error Code (5,4,x): Virtual Machine Detected
+The game cannot be run in a virtual machine. Please launch the game from your main operating system.",https://support.hoyoverse.com/hc/en-us/articles/52306179394073-Resolving-Common-Honkai-Star-Rail-Error-Codes,2025-11-20
+30,错误码手册,技术故障,HoYoPlay 报 8002 / 2002 等解压错误怎么办？,"How can I resolve file extraction errors like 8002, or 2002 on the HoYoPlay launcher?","解压时出现 8002 或 2002，通常说明下载到的游戏文件**已损坏或不完整**。
+
+**排查步骤：**
+
+1. 检查杀毒软件是否修改或删除了游戏文件，必要时把游戏安装目录加入**排除列表**；
+2. 删除损坏的文件并**重新下载**；
+3. 换一个磁盘位置或盘符安装，排查权限或空间问题；
+4. 确保网络稳定，可在 Wi-Fi 与移动数据间切换。
+
+**仍未解决时，请联系客服并提供：** 服务器与 UID（如有）、平台（如 Windows / macOS）、设备规格（CPU、GPU、内存、系统版本）、网络运营商、所在位置（国家/地区/城市或 IP）、网络诊断工具中自动更新测试结果的截图、以及问题录像（可上传 Google Drive 或 YouTube 并设为公开）。","Overview
+Error codes 8002 or 2002 during file extraction typically indicate that the downloaded game files are damaged or incomplete.
+Troubleshooting Steps
+Please try the following steps to resolve the issue:
+Check if your antivirus software has modified or deleted any game files. You may need to add the game's installation folder to your antivirus's exception list.
+Delete the corrupted files and download them again.
+Install the game to a different disk location or drive to check for permission or space issues.
+Ensure you are on a stable network. If possible, try switching between Wi-Fi and mobile data connections.
+Contact Us
+If the issue persists, please contact our Customer Support with the following information:
+Server and UID (if available)
+Platform (e.g., Windows, macOS)
+Device specifications (CPU, GPU, RAM, OS version)
+Internet Service Provider (ISP)
+Location (Country, Region, City, or IP address)
+A screenshot of the autopatch test result from the
+Network Diagnostic Tool
+A video recording of the issue. You can upload this to a service like Google Drive or YouTube and set the access to Public.",https://support.hoyoverse.com/hc/en-us/articles/50913710847129-How-can-I-resolve-file-extraction-errors-like-8002-or-2002-on-the-HoYoPlay-launcher,2025-11-20
+31,登录与网络,技术故障,登录报 1001 / 400_0 或卡在加载界面怎么办？,"How do I fix login errors like 1001, 400_0, or being stuck on the loading screen?","错误 1001、400_0、Global Distribution Error，以及卡在加载界面，通常都指向**网络连接问题**。
+
+**排查步骤：**
+
+1. 重启路由器；
+2. 重启设备；
+3. 确保网络稳定，尝试在 Wi-Fi 与移动数据之间切换；
+4. 关闭正在使用的 VPN、代理或其他第三方网络软件；
+5. 确认 **DNS 设置为自动获取**。
+
+> 仍未解决，请联系客服并提供：服务器、平台（PC / iOS / Android / PlayStation）、所在国家或地区、网络运营商、当前网络类型（Wi-Fi 或移动数据）、问题截图或视频。","Errors 1001, 400_0, Global Distribution Error, or being stuck on the loading screen often indicate a network connection issue.
+Troubleshooting Steps
+Please try the following steps to resolve the problem:
+Restart your router.
+Reboot your device.
+Ensure your internet connection is stable. Try switching from Wi-Fi to mobile data, or vice-versa.
+Disable any active VPNs, proxies, or other third-party network software.
+Ensure your DNS settings are set to automatic.
+Contact Us
+If the issue persists, please contact our Customer Support with the following details for further investigation:
+Your server
+Platform (PC, iOS, Android, PlayStation)
+Region/Country
+Network provider
+Current network type (Wi-Fi or mobile data)
+A screenshot or video of the issue",https://support.hoyoverse.com/hc/en-us/articles/50913727103769-How-do-I-fix-login-errors-like-1001-400-0-or-being-stuck-on-the-loading-screen,2026-11-19
+32,错误码手册,技术故障,HoYoPlay 报错 2002-0-0 怎么修？,How do I fix the HoYoPlay launch error 2002-0-0?,"**情况一：CPU 超频**
+
+部分超频 CPU（如 Intel 13/14 代 Core K 系列 i7/i9）存在已知兼容性问题。临时**降频**即可解决：
+
+1. 临时下调处理器频率；
+2. 重启电脑；
+3. 从 HoYoPlay 重新启动游戏。
+
+**情况二：常规 CPU 配置**
+
+1. 重启电脑；
+2. 下载修复工具 `StarRail_HoyoPlay_Repair_1.2.5.zip`；
+3. 解压到任意位置；
+4. 运行其中的 .exe 文件，自动执行解压检查；
+5. 完成后从 HoYoPlay 重新启动游戏。
+
+> 关于 CPU 降频的具体操作，官方提供了 Intel 社区公告、Unreal / Oodle 官方说明、Steam 社区方案以及 Intel XTU 与超频指南等参考链接。","This error can be resolved by trying one of the following solutions based on your computer's configuration.
+Troubleshooting Steps
+Situation 1: Overclocked CPU
+This error may occur on systems with overclocked CPUs, such as Intel 13th/14th Gen Core K-series i7/i9 processors, due to a known compatibility issue. Temporarily downclocking your CPU can resolve this.
+Temporarily downclock your processor.
+Restart your computer.
+Launch the game again from the HoYoPlay Launcher.
+Situation 2: Standard CPU Configuration
+If your CPU is not overclocked, use the dedicated repair tool to fix the extraction error.
+Restart your computer.
+Download the repair tool:
+StarRail_HoyoPlay_Repair_1.2.5.zip
+.
+Extract the ZIP file to any location.
+Run the .exe file to automatically perform an extraction check.
+Once complete, relaunch the game from the HoYoPlay Launcher.
+Additional Resources
+The following guides provide more information on CPU downclocking:
+Intel Community Update on Instability Reports
+Unreal Engine (Oodle) Solution
+Intel Community Discussion on CPU Errors
+Steam Community Workaround
+Intel Extreme Tuning Utility (XTU)
+Intel Overclocking Guide
+Contact Us
+If the issue persists after trying these steps, please contact our Customer Support for further assistance.",https://support.hoyoverse.com/hc/en-us/articles/50913723602329-How-do-I-fix-the-HoYoPlay-launch-error-2002-0-0,2025-11-20
+33,错误码手册,技术故障,提示「文件解压失败」怎么办？,What should I do if I receive a File decompression failed error?,"**排查步骤：**
+
+1. 检查安装路径中是否含有**特殊字符或非英文字符**；
+2. 换一个文件路径或目录重新安装；
+3. 从官网重新下载游戏并重装。
+
+> 若仍失败，请联系客服。","Troubleshooting Steps
+Check that the installation path does not contain any special or non-English characters.
+Try installing the game to a different file path or directory.
+Download the game again from the official website and reinstall it.
+Contact Us
+If the issue persists, please contact Customer Support for further assistance.",https://support.hoyoverse.com/hc/en-us/articles/52306196756377-What-should-I-do-if-I-receive-a-File-decompression-failed-error,2025-11-20
+34,启动器与安装,技术故障,游戏解压卡住不动怎么办？,What should I do if the game decompression is stuck?,"下载、更新或预下载过程中解压卡住时，请先**等待 20 分钟**观察是否会自动完成。仍未恢复时，可任选一种方式处理。
+
+**方式一：使用资源检查工具**
+
+1. 下载解压 https://hoyo.link/fkXhl2pi0
+2. 完全退出游戏启动器；
+3. 双击运行解压目录中的 `rpgcn_launcher_res_check.exe`；
+4. 重新打开启动器，点击开始游戏或重试更新。
+
+**方式二：手动下载并安装游戏包**
+
+> PC 游戏包体积较大，建议使用稳定的网络下载。
+
+1. 按客户端类型下载完整包：官方客户端 / Epic 客户端（官方提供对应下载地址）；
+2. 下载完成后解压游戏包；
+3. 在启动器中定位游戏文件：暂停下载 → 点击「已暂停」旁的按钮 → 选择「游戏设置」→ 在基本信息下选择「**迁移游戏**」；
+4. 选择包含解压后 `StarRail.exe` 的文件夹；
+5. 迁移完成后即可正常启动。","If the game decompression process gets stuck during a download, update, or pre-download, please wait for 20 minutes to see if it completes. If the issue persists, try one of the following methods.
+Troubleshooting Steps
+Situation 1: Use the Resource Check Tool
+Download and extract the tool from this link: https://hoyo.link/fkXhl2pi0
+Completely exit the game launcher.
+Double-click to run the ""rpgcn_launcher_res_check.exe"" file from the extracted folder.
+Relaunch the game launcher and click to start the game or retry the update.
+Situation 2: Manually Download and Install the Game Package
+Important:
+The PC game package is large. We recommend using a stable network connection for the download.
+Download the full game package for your client:
+Official Client: https://autopatchos.starrails.com/client/client/20250116223040_AaoONXoeynDpixoO/StarRail_3.0.0_os.7z
+Epic Client: https://autopatchos.starrails.com/client/client/20250116222353_8F7qLy0G97T1junt/StarRail_3.0.0_epic.7z
+Once the download is complete, extract the game package.
+Locate the game files in the HoYoPlay Launcher:
+Pause the game download in the launcher.
+Click the button next to
+Paused
+and select
+Game Settings
+.
+Under basic information, select
+Relocate Game
+.
+Choose the folder containing the extracted ""StarRail.exe"" file.
+After relocating, you can start the game normally.",https://support.hoyoverse.com/hc/en-us/articles/52306165052313-What-should-I-do-if-the-game-decompression-is-stuck,2025-11-20
+35,错误码手册,技术故障,启动时报「error at hooking api」怎么办？,What should I do if I get an 'error at hooking api' when starting the game?,"该错误通常可通过**修复 Microsoft Visual C++ 运行库**解决：
+
+1. 打开**控制面板**，进入「程序和功能」；
+2. 在搜索栏输入 `c++`；
+3. 逐个右键 Microsoft Visual C++ Redistributable 包，选择「更改」→「修复」。
+
+> 官方还提供了一个带图解的详细教程（B 站专栏），可对照操作。","This error can often be resolved by repairing the Microsoft Visual C++ Redistributable packages. Please follow these steps:
+Open the
+Control Panel
+and select
+Programs and Features
+.
+In the search bar, type ""c++"".
+Right-click each Microsoft Visual C++ Redistributable package, select
+Change
+, and then choose
+Repair
+.
+For a more detailed visual guide, please refer to this article:
+https://www.bilibili.com/read/cv9573027/
+.",https://support.hoyoverse.com/hc/en-us/articles/52306180120089-What-should-I-do-if-I-get-an-error-at-hooking-api-when-starting-the-game,2025-11-20
+36,登录与网络,技术故障,卡在列车加载界面进不去怎么办？,Why am I stuck on the train loading screen?,"**排查步骤：**
+
+1. 重启设备与路由器；
+2. 确认网络稳定，尝试切换网络（Wi-Fi ↔ 移动数据）；
+3. 关闭可能干扰连接的 VPN、代理或第三方软件；
+4. 确认 **DNS 设置为自动获取**；
+5. **删除注册表项**：`Win+R` 输入 `regedit` 打开注册表编辑器，定位到 `HKEY_CURRENT_USER\SOFTWARE`，删除以下两个文件夹：
+   - `HKEY_CURRENT_USER\Software\miHoYoSDK`
+   - `HKEY_CURRENT_USER\Software\Cognosphere\Star Rail`
+   然后重新登录游戏；
+6. 卸载游戏后重新安装。
+
+> 仍未解决，请联系在线客服并提供：UID、平台、设备信息（CPU/GPU/内存/系统版本）、地区、网络运营商、连接方式、网络诊断工具（autopatchos 测试页）加载完成后的截图、以及问题截图或录像。建议把材料上传到 Google Drive 并设为公开后提供链接。","If you are unable to enter the game because you are stuck on the train loading screen, please try the following troubleshooting steps.
+Troubleshooting Steps
+Restart your device and router.
+Check that your internet connection is stable. Try switching networks, such as from Wi-Fi to mobile data.
+Disable any VPN, proxy, or third-party software that may interfere with your connection.
+Ensure your DNS settings are set to automatic.
+Delete Registry Files by opening the Registry Editor (Windows key+R then click regedit) > Open HKEY_Current_User > SOFTWARE > Delete the following 2 folders: Computer\HKEY_CURRENT_USER\Software\miHoYoSDK and Computer\HKEY_CURRENT_USER\Software\Cognosphere\Star Rail > Log into the game again.
+Uninstall the game and then reinstall it.
+Contact Us
+If the issue persists, please contact our live support team with the following information for further investigation:
+In-game UID
+Platform (PC, iOS, Android, etc)
+Device information (CPU, GPU, RAM, OS Version)
+Region/Country
+Internet Service Provider
+Network Connection (WLAN/Mobile Data/Ethernet)
+Screenshot of autopatchos after all the information has loaded (https://autopatchos.starrails.com/test/StarRail_Network_Diagnostic_Tool.html)
+A screenshot or video recording of the issue
+We would suggest uploading all the requested files and information to a website such as Google Drive, setting the folder access to Public and providing us the link.",https://support.hoyoverse.com/hc/en-us/articles/50913726940953-Why-am-I-stuck-on-the-train-loading-screen,2025-11-20
+37,奖励领取与找回,技术故障,好友消耗了开拓力，为什么我没拿到回归任务奖励？,Why didn't I receive the Return Mission reward after my friend consumed Trailblaze Power?,"要完成该任务，你绑定的回归好友必须在**「星穹归乡」（Starlit Homecoming）活动期间**消耗开拓力。
+
+请先与好友确认：对方是否**在活动期内**消耗了开拓力。确认无误仍无奖励，请联系客服。","To complete the mission, your bound returning friend must consume Trailblaze Power while the
+Starlit Homecoming
+event is active.
+Please confirm with your friend that they used their Trailblaze Power during the event period.
+If the issue persists after confirmation, please contact Customer Support for assistance.",https://support.hoyoverse.com/hc/en-us/articles/52306155788185-Why-didn-t-I-receive-the-Return-Mission-reward-after-my-friend-consumed-Trailblaze-Power,2025-11-20
+38,登录与网络,技术故障,PC 端卡在登录界面并提示「程序未响应」怎么办？,"What should I do if the PC client is stuck on the login screen and says ""Program Not Responding""?","**排查步骤：**
+
+1. 更新显卡（GPU）驱动。建议做**干净安装**——先彻底卸载旧驱动，再装新驱动；
+2. 断开电脑上的所有外接硬件，重新启动游戏；
+3. 若仍无改善，联系客服并提供 `Player.log` 与 `Player-prev.log` 两个日志文件。","Please try the following steps to resolve the issue:
+Update your graphics card (GPU) drivers. Perform a
+clean install
+or completely uninstall the old drivers before installing the new ones.
+Disconnect all external hardware from your computer and relaunch the game.
+If the issue persists, contact Customer Support and provide your Player.log and Player-prev.log files.",https://support.hoyoverse.com/hc/en-us/articles/52306196185753-What-should-I-do-if-the-PC-client-is-stuck-on-the-login-screen-and-says-Program-Not-Responding,2025-11-20
+39,跃迁与保底,技术故障,跃迁的「查看详情」或「跃迁记录」页面是空白的？,Why is my Warp View Details or Records page blank?,"**排查步骤：**
+
+1. 切换网络连接，例如从 Wi-Fi 换成移动数据；
+2. 若仍空白，访问 https://gs.hoyoverse.com/hkrpg/event/e20211215gacha-v2/index.html 并对页面**截图**；
+3. 把截图提交客服进一步排查。","Troubleshooting Steps
+Try switching your network connection, for example, from Wi-Fi to mobile data.
+If the problem persists, visit the following link and take a screenshot of the page:
+https://gs.hoyoverse.com/hkrpg/event/e20211215gacha-v2/index.html?
+Please contact Customer Support and provide the screenshot for further investigation.",https://support.hoyoverse.com/hc/en-us/articles/52306179511449-Why-is-my-Warp-View-Details-or-Records-page-blank,2025-11-20
+40,跃迁与保底,技术故障,跃迁详情与记录页面的文字缺失怎么办？,Why is text missing from my Warp's View Details and Records page?,"**排查步骤：**
+
+1. 在 Wi-Fi 与移动数据之间切换，这一步通常就能解决；
+2. 若仍缺字，联系客服并提供：跃迁页面的语言设置、以及按对应语言访问下方链接后的截图。
+
+**链接格式：**
+`https://webstatic.mihoyo.com/admin/mi18n/hkrpg_cn/m12211711281351/m12211711281351-[语言代码].json`
+
+**语言代码对照：**
+
+| 语言 | 代码 | 语言 | 代码 |
+| --- | --- | --- | --- |
+| 简体中文 | zh-cn | 繁体中文 | zh-tw |
+| 英语 | en-us | 日语 | ja-jp |
+| 韩语 | ko-kr | 法语 | fr-fr |
+| 德语 | de-de | 西班牙语 | es-es |
+| 葡萄牙语 | pt-pt | 俄语 | ru-ru |
+| 泰语 | th-th | 越南语 | vi-vn |
+| 印尼语 | id-id | 土耳其语 | tr-tr |","Troubleshooting Steps
+Try switching between your Wi-Fi and mobile data connection. This step often resolves the issue.
+If the problem continues, please contact Customer Support with the following information:
+The language setting of your Warp page.
+A screenshot from the link below after adjusting it for your language.
+Link:
+https://webstatic.mihoyo.com/admin/mi18n/hkrpg_cn/m12211711281351/m12211711281351-
+[language_code]
+.json
+Important:
+Please replace
+[language_code]
+in the URL with the code for your game language from the list below.
+Language Codes:
+English: en-us
+French: fr-fr
+German: de-de
+Spanish: es-es
+Portuguese: pt-pt
+Russian: ru-ru
+Japanese: ja-jp
+Korean: ko-kr
+Thai: th-th
+Vietnamese: vi-vn
+Indonesian: id-id
+Traditional Chinese: zh-tw
+Simplified Chinese: zh-cn
+Turkish: tr-tr",https://support.hoyoverse.com/hc/en-us/articles/52306164830361-Why-is-text-missing-from-my-Warp-s-View-Details-and-Records-page,2025-11-20
+41,画面与性能,技术故障,游戏内的物件加载不出来怎么办？,What should I do if game objects are not loading correctly?,"若物件无法加载，导致无法交互或解谜无法完成：
+
+1. 重启游戏，或传送到其他地图后再返回；
+2. 若问题持续，尝试换一台设备游玩。","If objects are failing to load, preventing interaction or puzzle completion, please try the Troubleshooting Steps.
+Restart the game, or teleport to another map and then return.
+If the problem continues, try playing on a different device.",https://support.hoyoverse.com/hc/en-us/articles/52306164745369-What-should-I-do-if-game-objects-are-not-loading-correctly,2025-11-20
+42,画面与性能,技术故障,星铁闪退或卡死怎么办？,Why is Honkai: Star Rail crashing or freezing?,"**排查步骤：**
+
+1. 在登录界面点击「更新」，选择「**重新校验已下载资源的完整性**」并确认，校验完成后重启游戏；
+2. 把显卡驱动更新到最新版，安装时选择干净安装，或先彻底卸载旧驱动；
+3. 确认当前设备满足最低配置要求。
+
+**需要联系客服时请提供：** UID、设备型号、设备规格、完整问题的截图或录像、崩溃发生的确切时间，以及日志与转储文件：
+
+| 文件 | 路径 |
+| --- | --- |
+| `Player.log` / `Player-prev.log` | `%USERPROFILE%\AppData\LocalLow\Cognosphere\Star Rail` |
+| `.dmp` 文件 | `%USERPROFILE%\AppData\Local\Temp\Cognosphere\Star Rail` |
+| `output_log.txt` | `C:\Users\XXX\AppData\LocalLow\Cognosphere\Star Rail\output_log.txt` |
+
+> **重要：** `output_log.txt` 必须在**问题正在发生**时提取，因为游戏重启后日志会被重置。建议在云盘上新建一个名为 `crash` 的文件夹，上传后提供公开分享链接。","If your game is crashing or freezing, please try the following troubleshooting steps.
+Troubleshooting Steps
+On the login screen, click the
+Update
+button, then select
+Re-verify the integrity of the downloaded resources
+and
+Confirm
+. Relaunch the game after the verification completes.
+Update your graphics card (GPU) drivers to the latest version. During installation, choose the clean install option or uninstall the old driver completely before installing the new one.
+Please check that your current device meets our minimum specified requirements.
+Contact Us
+If the issue persists, please contact Customer Support with the following information:
+UID
+Device Model
+Device Specifications
+Screenshots or a video recording of the entire issue.
+Log and dump files, along with the exact time the crash occurred.
+File Paths:
+Player.log & Player-prev.log:
+%USERPROFILE%\AppData\LocalLow\Cognosphere\Star Rail
+.dmp file:
+%USERPROFILE%\AppData\Local\Temp\Cognosphere\Star Rail
+output_log.txt:
+C:\Users\XXX\AppData\LocalLow\Cognosphere\Star Rail\output_log.txt
+To send the files, create a folder named 'crash' on a cloud service like Google Drive, upload the files, and provide us with the public share link.
+Important:
+Please retrieve the output_log.txt file while the issue is occurring, as the log resets after restarting the game.",https://support.hoyoverse.com/hc/en-us/articles/50913710416281-Why-is-Honkai-Star-Rail-crashing-or-freezing,2025-11-20
+43,登录与网络,技术故障,总是掉线怎么办？,Why do I keep getting disconnected from the game and how can I fix it?,"**排查步骤：**
+
+1. 确保网络稳定：切到信号更强的 Wi-Fi、换一个移动数据网络，或改用有线连接；
+2. 重启路由器等网络设备以刷新连接；手机端还可开关一次飞行模式；
+3. 断开共享同一网络的其他闲置设备，降低网络拥堵；
+4. 换一个网络测试，判断是否为你常用网络本身的问题。
+
+> 仍未解决，请联系客服并提供：所在地区与游戏服务器、网络运营商名称、掉线发生的具体时机描述、以及问题截图或视频（如有）。","Experiencing disconnections or lag can be frustrating. Please follow these Troubleshooting Steps to help stabilize your connection.
+Troubleshooting Steps
+Ensure your network connection is stable. Try switching to a stronger Wi-Fi signal or a different mobile data network, or using a cabled internet connection.
+Refresh your connection by restarting network devices like your router. On a mobile device, you can also toggle airplane mode on and off.
+Reduce network congestion by disconnecting any unused devices that are sharing your network.
+If possible, switch to a different network to determine if the issue is specific to your primary one.
+Contact Us
+If the issue persists, please contact our Customer Support. To help us investigate efficiently, please provide the following information:
+Your region and game server
+Your network provider's name
+A description of when the disconnections occur
+A screenshot or video of the issue, if available",https://support.hoyoverse.com/hc/en-us/articles/50913723768601-Why-do-I-keep-getting-disconnected-from-the-game-and-how-can-I-fix-it,2025-11-20
+44,账号与设置,技术故障,手机端无法保存或分享游戏内照片？,Why can't I share or save in-game photos on my mobile device?,"要保存或分享游戏内照片，必须授予《崩坏：星穹铁道》**存储权限**。
+
+**开启方式：** 进入设备「设置」→ 找到「应用权限」→ 为星铁开启存储或读写权限。","To save or share in-game photos, you must grant Honkai: Star Rail access to your device's storage.
+To enable the required permissions:
+Navigate to your device's
+Settings
+.
+Locate the menu for
+App Permissions
+.
+Enable the storage or read/write permissions for Honkai: Star Rail.",https://support.hoyoverse.com/hc/en-us/articles/50913754529305-Why-can-t-I-share-or-save-in-game-photos-on-my-mobile-device,2025-11-20
+45,画面与性能,技术故障,为什么无法调整「渲染精度」设置？,Why can't I adjust the Rendering Quality settings?,要调整「渲染精度」，请先在画面选项中把 **NVIDIA DLSS** 设为**关闭**。,"To adjust the
+Rendering Quality
+settings, please set
+NVIDIA DLSS
+to
+Off
+in your graphics options.",https://support.hoyoverse.com/hc/en-us/articles/50913742586137-Why-can-t-I-adjust-the-Rendering-Quality-settings,2025-11-20
+46,画面与性能,技术故障,PC 端重启游戏后画质设置被重置？,Why do my graphics settings reset after restarting the game on PC?,"这通常是因为 **NVIDIA GeForce Experience** 或 **NVIDIA App** 为星铁开启了「游戏优化」功能。
+
+**解决方式：** 打开 NVIDIA 相关应用，对该游戏的设置点击「**还原（Restore）**」，然后再启动游戏。此后游戏内的画质设置就能在重启后正常保留。","This issue may occur if the game optimization feature is enabled for Honkai: Star Rail in
+NVIDIA GeForce Experience
+or the
+NVIDIA App
+.
+To resolve this, please open the NVIDIA application and click the
+Restore
+button for the game's settings before launching. This will allow your in-game graphics settings to apply correctly after a restart.",https://support.hoyoverse.com/hc/en-us/articles/52306164930841-Why-do-my-graphics-settings-reset-after-restarting-the-game-on-PC,2025-11-20
+47,画面与性能,技术故障,画面异常（NPC 变形、地图破损、画面撕裂）怎么修？,"How do I fix graphical glitches like weird NPC appearances, broken maps, or screen tearing?","画面问题可能来自设备不兼容、设置不当或软件冲突。
+
+**排查步骤：**
+
+1. 确认设备在官方支持列表内且满足最低配置；
+2. 调整画质：设置 → 画面设置，将「画面质量」调为**中**；或 设置 → 其他设置，开启「**兼容模式**」。修改后需**重启游戏**生效；
+3. 把帧率从 60 降到 **30**；
+4. 确保显卡驱动与 DirectX 均为最新版本；
+5. 通过启动器或游戏内设置校验文件完整性，修复损坏数据；
+6. 稳定网络：重置网络、在 Wi-Fi 与蜂窝数据间切换、关闭 VPN 或代理；
+7. 临时关闭杀毒软件排查冲突（若仍存在，请提供杀毒软件名称与版本）；
+8. 有条件的话换一台设备测试，判断是否为当前设备的硬件或软件问题。
+
+> 仍无改善，请联系客服并提供设备规格与问题录像。","Graphical issues can be caused by device incompatibility, incorrect settings, or software conflicts. Please follow the steps below to resolve them.
+Troubleshooting Steps
+Confirm your device is on the official supported list and meets the minimum requirements.
+Adjust in-game graphics. Go to
+Settings
+>
+Graphics Settings
+and set
+Graphics Quality
+to
+Medium
+, or go to
+Settings
+>
+Other Settings
+and enable
+Compatible Mode
+. Restart the game for these changes to take effect.
+Lower your FPS settings from 60 to 30.
+Ensure your graphics card driver and DirectX are updated to the latest versions.
+Verify the integrity of your game files via the game launcher or in-game settings to repair any corrupted data.
+Stabilize your network by resetting it, switching between Wi-Fi and cellular data, or disabling any VPN or proxy services.
+Temporarily disable your antivirus software to check for conflicts. If the issue persists, please provide us with the name and version of your antivirus program.
+Test the game on another device, if available, to determine if the issue is specific to your device's hardware or software.
+If your issues persist, you may contact Customer Service, and provide them with your device specifications, as well as a video of your issue, so that they will be able to provide you with further assistance.",https://support.hoyoverse.com/hc/en-us/articles/50913723886873-How-do-I-fix-graphical-glitches-like-weird-NPC-appearances-broken-maps-or-screen-tearing,2026-09-22
+48,大世界与角色,技术故障,为什么最近收不到角色发来的消息了？,Why haven't I received any character messages recently?,"角色消息**每天随机**发送，能收到哪些取决于：
+
+- 你**拥有的角色**；
+- 你当前的**开拓任务进度**。",Character messages are sent randomly on a daily basis. The messages you receive depend on the characters you own and your current Trailblaze Mission progress.,https://support.hoyoverse.com/hc/en-us/articles/52306169899673-Why-haven-t-I-received-any-character-messages-recently,2025-11-20
+49,玩法解锁,技术故障,开拓者档案里的「混沌回忆」记录不对？,Why is my Memory of Chaos record in the Trailblazer Profile incorrect?,开拓者档案中的混沌回忆记录，**只在该关卡达成 3 星通关后**才会更新。,"The Memory of Chaos record in your
+Trailblazer Profile
+only updates after you achieve a 3-star completion for that stage.",https://support.hoyoverse.com/hc/en-us/articles/52306155386905-Why-is-my-Memory-of-Chaos-record-in-the-Trailblazer-Profile-incorrect,2025-11-20
+50,大世界与角色,技术故障,角色卡在地图外面怎么办？,What can I do if my character is stuck outside the map?,"可以通过传送重置角色位置：
+
+1. 传送到地图上的其他位置；
+2. 再回到原来的区域。
+
+> 如果无法传送离开，可以到设置里查看是否提供了「**脱离卡死（Unstuck）**」按钮。","You can reset your character's position by teleporting:
+Teleport to a different location on the map. (If you are unable to teleport away, you may check your Settings to see if the Unstuck button is available.)
+Return to your original area.",https://support.hoyoverse.com/hc/en-us/articles/52306196558105-What-can-I-do-if-my-character-is-stuck-outside-the-map,2025-11-20
+51,启动器与安装,技术故障,HoYoPlay 里下载速度慢或下载失败？,Why is my game download speed slow or failing in HoYoplay?,"- 切换网络环境后**重新开始**下载；
+- 若游戏装在机械硬盘上，建议改到**固态硬盘（SSD）**，性能会更好。","If you encounter slow download speeds or download failure errors (e.g. 600x), please try the following:
+Switch your network environment and restart the download.
+If you are using a mechanical hard drive, we recommend installing the game on a solid-state drive (SSD) for better performance.",https://support.hoyoverse.com/hc/en-us/articles/50913726909081-Why-is-my-game-download-speed-slow-or-failing-in-HoYoplay,2025-11-20
+52,账号与设置,技术故障,Nintendo Switch 手柄在 PC 上不能用？,Why does my Nintendo Switch controller not work correctly on PC?,"Nintendo Switch 手柄**不在 PC 端的官方支持范围内**，使用它连接游戏可能出问题。
+
+官方表示正在收集社区反馈，以在后续版本中改善设备兼容性。
+
+> **PC 与 iOS 端仅支持 Xbox、PS4 及以上的手柄。**","Nintendo Switch controllers are not officially supported on PC. You may experience issues when using one with the game.
+We are actively considering community feedback to improve device compatibility in future updates.
+Please note that the game only supports XBOX , PS4 and above controllers on PC and iOS.",https://support.hoyoverse.com/hc/en-us/articles/50913723265817-Why-does-my-Nintendo-Switch-controller-not-work-correctly-on-PC,2025-11-20
+53,奖励领取与找回,技术故障,带奖励的邮件为什么会从邮箱里消失？,Why did the mail containing my reward disappear from my inbox?,"游戏内所有邮件都设有**有效期**，到期后由系统**自动删除**。
+
+请尽快在邮箱中领取物品与奖励，避免损失。","All in-game mail has an expiration date. Once a mail expires, it is automatically deleted by the system.
+To prevent any losses, please claim items and rewards from your inbox as soon as possible.",https://support.hoyoverse.com/hc/en-us/articles/50913754406041-Why-did-the-mail-containing-my-reward-disappear-from-my-inbox,2025-11-20
+54,画面与性能,技术故障,角色出现模型显示异常怎么修？,How do I fix visual glitches affecting my character?,"**排查步骤：**
+
+1. 重启游戏；
+2. 在登录界面点击**扳手图标**修复游戏文件；
+3. 降低游戏内分辨率；
+4. 清除游戏缓存；
+5. 把设备操作系统更新到最新版本；
+6. 关闭其他后台运行的应用。
+
+> 仍未解决，请联系客服并提供：设备型号、系统版本、CPU/GPU/内存/存储、以及 Bug 录像。","Please try the following steps to resolve visual glitches:
+Restart the game.
+Repair the game files using the
+Wrench Symbol
+on the login screen.
+Lower the in-game resolution.
+Clear the game's cache.
+Update your device’s operating system to the latest version.
+Close any other applications running in the background.
+Contact Us
+If the issue persists, please contact Customer Support with the following information for further assistance:
+Device Model
+OS Version
+CPU/GPU/RAM/Storage
+A video recording of the bug",https://support.hoyoverse.com/hc/en-us/articles/50913710166425-How-do-I-fix-visual-glitches-affecting-my-character,2025-11-20
+55,启动器与安装,技术故障,下载语音包的时候能进游戏玩吗？,Can I play the game while downloading Voice Packs?,**不能。** 语音包下载期间无法进入游戏，建议挑方便的时间再下载。,You cannot play the game while Voice Packs are downloading. We recommend downloading them at a convenient time.,https://support.hoyoverse.com/hc/en-us/articles/50913742389529-Can-I-play-the-game-while-downloading-Voice-Packs,2025-11-20
+56,画面与性能,技术故障,设备只满足最低配置，能流畅玩吗？,Can I play the game smoothly if my device only meets the minimum specifications?,"满足最低配置可以**运行**游戏，但可能出现加载时间长、帧率低、画面复杂的场景卡顿等表现问题。
+
+**优化建议：**
+
+1. 在设置中把「画面质量」等相关选项调为**低**；
+2. 关闭所有后台应用，释放内存与 CPU 资源；
+3. 确保网络稳定，避免卡顿或掉线；
+4. 把设备系统与游戏都更新到最新版本；
+5. 若仍不理想，建议改用满足**推荐配置**的设备。推荐配置可在 HoYoLAB 的版本更新维护公告中查看。","Devices that meet the minimum specifications can run the game but may experience performance issues such as long loading times, low frame rates, or freezing in visually demanding scenes.
+To improve performance, please try the following troubleshooting steps:
+In the game's settings, set the
+Graphics Quality
+and other related settings to
+Low
+.
+Close all background applications to free up memory and CPU resources.
+Ensure you are playing on a stable network connection to prevent lag or disconnections.
+Update your device's operating system and the game to the latest versions.
+If performance issues persist, consider using a device that meets the recommended specifications for a smoother experience. You can view the recommended specifications from the latest Version Update and Maintenance Notice in HoYoLAB.",https://support.hoyoverse.com/hc/en-us/articles/50913742344217-Can-I-play-the-game-smoothly-if-my-device-only-meets-the-minimum-specifications,2025-11-20
+57,启动器与安装,技术故障,打开 HoYoPlay 提示「Current game.exe is illegal」怎么办？,How do I fix the 'Current game.exe is illegal' error message when I open the HoYoPlay Launcher?,"**排查步骤：**
+
+1. 从星铁官网下载最新版启动器：https://hsr.hoyoverse.com/en-us/
+2. **完全卸载**当前启动器，避免版本冲突；
+3. 安装刚从官网下载的新版本；
+4. 安装完成后登录，即可启动或下载游戏。","Troubleshooting Steps
+Download the latest launcher from the official Honkai: Star Rail website:
+https://hsr.hoyoverse.com/en-us/
+.
+Completely uninstall the current launcher from your system to avoid conflicts.
+Install the new version you downloaded from the official site.
+Once the installation is complete, log in to launch or download the game.",https://support.hoyoverse.com/hc/en-us/articles/50913723131801-How-do-I-fix-the-Current-game-exe-is-illegal-error-message-when-I-open-the-HoYoPlay-Launcher,2025-11-20
+58,跃迁与保底,特殊处理,不小心兑换错了星轨通票/专票怎么办？,What can I do if I accidentally exchanged for the wrong Star Rail Pass?,"若你的情况**同时满足**以下全部条件，客服可协助撤销通票与专票之间的误兑换：
+
+| 条件 | 要求 |
+| --- | --- |
+| 时间 | 兑换发生在 **72 小时**内 |
+| 来源 | 使用**星琼**或**未竟的星芒（Undying Starlight）**兑换 |
+| 状态 | 误兑换的通票**未被使用**，仍在背包中 |
+| 频次 | 最近 **30 天**内未成功办理过撤销（该服务每 30 天仅限一次） |
+
+> **处理期间请勿使用这些通票**，以确保撤销能够顺利完成。
+
+**提交方式：** 游戏内菜单 → 问题反馈 → 帮助中心 → 「星轨通票与星轨专票兑换错误」。
+
+申请通过后，错误类型的通票会被扣除，正确类型将发放到账号。建议在此期间保持在线以便流程顺利。","We can assist with reversing a mistaken exchange between a Star Rail Pass and a Star Rail Special Pass if your situation meets all of the following criteria:
+The exchange occurred within the last 72 hours.
+The exchange was made using Stellar Jade or Undying Starlight.
+The mistakenly exchanged passes are unused and remain in your inventory.
+You have not had a successful reversal processed within the last 30 days, as this service can only be used once per 30-day period.
+It is important to not use the exchanged passes while your request is being processed to ensure the reversal can be completed.
+If you meet all conditions, submit a request by navigating to the in-game menu via
+Bug Report >
+Help Center >
+Star Rail Pass & Star Rail Special Pass Exchange Errors
+.
+After your application is approved, the incorrect passes will be deducted, and the correct type will be issued to your account. We recommend staying online during this period to ensure a smooth process.",https://support.hoyoverse.com/hc/en-us/articles/50913727533209-What-can-I-do-if-I-accidentally-exchanged-for-the-wrong-Star-Rail-Pass,2025-11-20
+59,账号与设置,特殊处理,开拓者的性别可以改吗？,How do I change my Trailblazer's gender?,**不能。** 开拓者的性别在初始选择后无法更改。,The Trailblazer's gender cannot be changed after the initial selection.,https://support.hoyoverse.com/hc/en-us/articles/50913736271897-How-do-I-change-my-Trailblazer-s-gender,2026-09-29
+60,奖励领取与找回,特殊处理,没领的邮件为什么消失了？,Why did my unclaimed mail disappear?,"游戏内邮件设有**有效期**，到期后自动删除。
+
+请及时领取邮件附件，避免不必要的损失。",In-game mail has an expiration date and will be automatically deleted once it expires. Please claim any attachments from your mail promptly to prevent unnecessary losses.,https://support.hoyoverse.com/hc/en-us/articles/50913709855769-Why-did-my-unclaimed-mail-disappear,2025-11-20
+61,兑换与邀请,特殊处理,邀请码为什么无效？,Why is my invitation code invalid?,"邀请码显示无效，可能是以下原因：
+
+1. **已用满名额**——每个邀请码限 **3 名**玩家使用，请换一个新的邀请码；
+2. **输入有误**——请核对大小写与位数是否正确。","An invitation code may be shown as invalid for the following reasons:
+The code has reached its usage limit of three players. Please try a new code.
+The code was entered incorrectly. Please verify that the capitalization and number of digits are correct.",https://support.hoyoverse.com/hc/en-us/articles/52306209215257-Why-is-my-invitation-code-invalid,2025-11-20
+62,养成与材料,特殊处理,误分解的 5 星遗器 / 4 星光锥能找回吗？,How can I recover an accidentally salvaged 5-star Relic or 4-star Light Cone?,"可以在游戏内申请找回误分解的 5 星遗器或 4 星光锥。
+
+**操作路径：**
+
+1. 打开**手机**菜单；
+2. 选择**问题反馈**；
+3. 选择「**遗器/光锥分解找回**」。
+
+> 提交申请前，请先仔细阅读该页面中列出的规则与找回条件。","You can apply to retrieve accidentally salvaged 5-star Relics or 4-star Light Cones in-game.
+Open the
+Smartphone
+menu.
+Select
+Bug Report
+.
+Choose the
+Relic/Light Cone Salvage Retrieval
+option.
+Please review the rules and retrieval conditions provided in this section before submitting a request.",https://support.hoyoverse.com/hc/en-us/articles/52306180180633-How-can-I-recover-an-accidentally-salvaged-5-star-Relic-or-4-star-Light-Cone,2025-11-20
+63,兑换与邀请,特殊处理,iOS 上为什么找不到兑换码按钮？,Why can't I find the redeem code button on my iOS device?,"iOS 设备**暂不提供**游戏内兑换功能，请改用官方兑换网站。
+
+**第一步：确保游戏账号已绑定 HoYoverse 账号**
+
+1. 游戏内进入 设置 → 账号设置 → HoYoverse 账号中心；
+2. 绑定邮箱，或其他登录方式（Google、Apple、Facebook、Twitter）。
+
+**第二步：兑换**
+
+访问星铁官方兑换页面，用已绑定的账号登录后即可兑换。","The in-game code redemption feature is currently unavailable on iOS devices. To redeem codes, please use the official Honkai: Star Rail gift redemption website.
+First, ensure your game account is linked to a HoYoverse Account by following these steps:
+In the game, go to
+Settings
+>
+Account Settings
+>
+HoYoverse Account Center
+.
+Link an email or another login method, such as Google, Apple, Facebook, or Twitter.
+Visit the
+Honkai: Star Rail gift redemption page
+and log in with your linked account to redeem your codes.",https://support.hoyoverse.com/hc/en-us/articles/52306155422873-Why-can-t-I-find-the-redeem-code-button-on-my-iOS-device,2025-11-20
+64,跃迁与保底,特殊处理,怎么查始发跃迁记录？,How can I check my Departure Warp records?,"**操作路径：** 问题反馈 → 账号记录 → 「始发跃迁记录查询」。
+
+> 跃迁历史**仅保存 6 个月**，超过该期限的记录不会显示。","You can view your Departure Warp history in-game by following these steps:
+Go to
+Bug Report
+.
+Select
+Account History
+.
+Choose
+Departure Warp Record Check
+.
+Please note that Warp history is only saved for 6 months. Records older than this period will not be displayed.",https://support.hoyoverse.com/hc/en-us/articles/52306179913625-How-can-I-check-my-Departure-Warp-records,2025-11-20
+65,跃迁与保底,特殊处理,怎么看跃迁记录？为什么最新抽卡没显示？,"How can I check my Warp history, and why aren't my latest pulls showing up?","**查看路径：** 跃迁界面 → 查看详情 → 「记录」标签页。
+
+**几点重要说明：**
+
+- 受数据同步延迟影响，**最新记录最多需 1 小时**才会出现；
+- 角色联动跃迁与光锥联动跃迁可显示**过去 24 个月**的历史；
+- 记录页只显示最近 **6 个月**的跃迁历史；
+- 超过 6 个月的记录虽然不再显示，但**仍被正确计入保底抽数**；
+- 每条记录显示的时间对应**设备时区设置**。","How to Check Your Warp History
+Navigate to the
+Warp
+screen.
+Select
+View Details
+.
+Open the
+Records
+tab.
+Important:
+New Warp records may take up to one hour to appear due to a data synchronization delay.
+The Character Collaboration Warp and Light Cone Collaboration Warp show the past 24 months of the Warp history.
+The records page displays your Warp history from the last six months.
+It is important to know that records older than six months, while no longer visible, are still correctly factored into your guaranteed Warp pity count.
+The time displayed for each Warp corresponds to your device's time zone settings.",https://support.hoyoverse.com/hc/en-us/articles/50913754903577-How-can-I-check-my-Warp-history-and-why-aren-t-my-latest-pulls-showing-up,2026-07-25
+66,跃迁与保底,特殊处理,不同卡池与复刻的保底机制是怎样的？,How does the pity system work for different banners and reruns?,"每类跃迁卡池都有独立的概率与保底机制，各池抽数**分别计算**。
+
+**角色活动跃迁**
+
+| 项目 | 规则 |
+| --- | --- |
+| 5 星 | 90 抽**内必出至少一个 5 星角色；基础概率 0.600%，含保底的综合概率 1.600% |
+| 4 星 | 10 抽**内必出至少一个 4 星或以上 |
+
+**光锥活动跃迁**
+
+| 项目 | 规则 |
+| --- | --- |
+| 5 星 | 80 抽**内必出至少一个 5 星光锥；基础概率 0.800% |
+| 限定保底 | 抽到 5 星时 **75%** 为当期限定光锥；若不是，则下一个 5 星**必定**为限定 |
+| 4 星 | 10 抽**内必出至少一个 4 星或以上，其中 **75%** 为当期 4 星限定光锥之一 |
+
+**常驻跃迁**
+
+| 项目 | 规则 |
+| --- | --- |
+| 5 星 | 90 抽**内必出至少一个 5 星角色或光锥；基础概率 0.600%（角色 0.300% + 光锥 0.300%） |
+| 4 星 | 10 抽**内必出至少一个 4 星或以上；基础概率 5.100%，由角色与光锥分摊 |
+
+> **重要：** 角色活动跃迁、光锥活动跃迁、常驻跃迁等各类卡池都拥有**各自独立的保底计数**，互不影响、互不继承。
+
+最准确的限定内容与概率请以游戏内对应跃迁界面的「查看详情」为准。","Each Warp banner has unique drop rates and guarantee systems. The number of Warps made on each banner is counted separately.
+Character Event Warp
+5-Star Items:
+You are guaranteed a 5-star character at least once every 90 Warps. The base drop rate is 0.600%, with a consolidated rate of 1.600% including the guarantee.
+4-Star Items:
+You are guaranteed a 4-star or higher item at least once every 10 Warps.
+Light Cone Event Warp
+5-Star Items:
+You are guaranteed a 5-star Light Cone at least once every 80 Warps. The base drop rate is 0.800%.
+Featured 5-Star Guarantee:
+When you obtain a 5-star Light Cone, there is a 75% chance it will be the featured one. If it is not, your next 5-star Light Cone from this Warp is guaranteed to be the featured one.
+4-Star Items:
+You are guaranteed a 4-star or higher item at least once every 10 Warps. This includes a 75% chance of receiving one of the featured 4-star Light Cones.
+Regular Warp (Standard)
+5-Star Items:
+You are guaranteed a 5-star character or Light Cone at least once every 90 Warps. The base drop rate is 0.600%, split between characters (0.300%) and Light Cones (0.300%).
+4-Star Items:
+You are guaranteed a 4-star or higher item at least once every 10 Warps. The base drop rate is 5.100%, which is split between characters and Light Cones.
+Important!
+Each Warp banner type, such as the Character Event Warp, Light Cone Event Warp, and Regular Warp has its own independent pity counter. The cumulative Warp count is independent of and unaffected by other types of Warps.
+For the most accurate and specific information, including featured items and drop rates, tap the
+View Details
+button on the respective Warp screen in-game.",https://support.hoyoverse.com/hc/en-us/articles/50913710696217-How-does-the-pity-system-work-for-different-banners-and-reruns,2026-07-12
+67,养成与材料,特殊处理,燃料超过储存上限会丢失吗？,Will I lose Fuel if it exceeds the storage limit?,**不会。** 获得的燃料都会安全存入背包，即使数量超过 99 也不会丢失。,"All Fuel you obtain will be safely added to your inventory, and you will not lose any, even if the amount exceeds 99.",https://support.hoyoverse.com/hc/en-us/articles/50913727304985-Will-I-lose-Fuel-if-it-exceeds-the-storage-limit,2025-11-20
+68,账号与设置,特殊处理,我的昵称/资料为什么被重置了？,Why was my name/profile reset?,"通常是因为违反了相关规则。具体说明请查看游戏内邮件。
+
+如对该处理有异议，请联系客服并提供：UID、问题描述、问题截图（如有）。","We are afraid that you have violated the relevant rules. Please refer to your in-game mail for further details.
+If you disagree with this action, please contact our Customer Support with the following information:
+UID
+Issue Description
+A screenshot of the issue, if available",https://support.hoyoverse.com/hc/en-us/articles/50913754355865-Why-was-my-name-profile-reset,2026-08-19
+69,活动与社区,特殊处理,如何取消「银河探索计划 / Project Astro-Warp」的报名？,How do I cancel my sign up to the Galaxy Explorer Program/Project Astro-Warp,"退出该测试项目需联系客服办理。
+
+- 请准备好**报名时使用的邮箱地址**；
+- 客服会将你的请求转交相关团队处理。","To withdraw from the beta test program, you need to contact our Customer Support.
+Have the email address you used for the signup ready.
+Our Customer Support will forward your request to the relevant team for processing.",https://support.hoyoverse.com/hc/en-us/articles/50913726583577-How-do-I-cancel-my-sign-up-to-the-Galaxy-Explorer-Program-Project-Astro-Warp,2025-11-20
+70,剧情与任务推进,任务问题,任务 NPC 不见了或隐身怎么办？,Why is my quest NPC missing or invisible?,"**排查步骤：**
+
+1. 调整画质：在低/中与高/极高之间切换一次；
+2. 在显示设置里，在「普通模式」与「**兼容模式**」之间切换；
+3. 校验文件完整性：完全登出后，在登录界面点击「更新」执行文件检查与修复；
+4. 确保网络稳定，清除游戏缓存，关闭不必要的后台应用；
+5. 重启设备与游戏客户端；
+6. 传送到其他地图后再返回 NPC 所在位置，重新触发区域加载。
+
+> 若全部无效，请联系客服并提供：角色站在 NPC 位置的录像、设备信息（平台、系统、规格）、以及与具体任务相关的任务名截图或视频。","If an NPC required for your quest is missing, invisible, or not spawning, please try the following troubleshooting steps to resolve the issue.
+Troubleshooting Steps
+Adjust your in-game graphics settings by switching between Low/Medium and High/Very High options.
+Navigate to Display Settings and switch between
+Normal Mode
+and
+Compatible Mode
+.
+Verify your game's file integrity. Log out completely and select the
+Update
+button on the login screen to run a file check and repair.
+Ensure a stable internet connection, clear the game's cache, and close unnecessary background applications.
+Restart your device and the game client.
+Teleport to a different map and then return to the NPC's location to re-trigger the area to load.
+Contact Us
+If the issue persists after trying all the steps, please provide our Customer Support with the following information for investigation:
+A video recording showing your character at the NPC's location on the map.
+Your device information: platform (e.g., PC, iOS, Android), operating system, and specifications.
+A screenshot or video of your mission name if the issue is related to a specific mission.",https://support.hoyoverse.com/hc/en-us/articles/50913727457817-Why-is-my-quest-NPC-missing-or-invisible,2026-11-24
+71,剧情与任务推进,任务问题,任务 NPC 显示为不可用？,Why is the NPC for my quest unavailable?,"若某个 NPC 正参与你**其他进行中的任务**，就会显示为「占用」状态。
+
+**解决方式：** 先完成同样涉及该角色的其他任务。","An NPC may appear as occupied if they are currently involved in another one of your active quests.
+To make the NPC available, please complete any other quests that also feature this character.",https://support.hoyoverse.com/hc/en-us/articles/50913753890969-Why-is-the-NPC-for-my-quest-unavailable,2026-08-26
